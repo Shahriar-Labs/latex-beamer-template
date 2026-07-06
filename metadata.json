@@ -1,0 +1,8 @@
+{
+  "name": "Astrophysics Beamer Talk",
+  "compiler": "pdflatex",
+  "description": "An elegant, pdflatex-safe Beamer presentation template for science talks and colloquia \u2014 custom theme, no fontspec required.",
+  "source": "https://letx.app/templates/conferences/physics-colloquium-talk/",
+  "author": "LetX",
+  "license": "MIT"
+}
