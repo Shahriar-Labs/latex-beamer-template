@@ -6,7 +6,7 @@
 
 **An elegant, pdflatex-safe Beamer presentation template for science talks and colloquia — custom theme, no fontspec required.**
 
-**[Open this template in LetX](https://letx.app/open?template=physics-colloquium-talk)**: it becomes a new project you can edit and compile in your browser, with no LaTeX install, real-time collaboration and compiles that take a few seconds. Its page in the gallery is [here](https://letx.app/templates/conferences/physics-colloquium-talk/).
+Edit and compile this template in your browser at **[letx.app](https://letx.app/templates/conferences/physics-colloquium-talk/)**, with no LaTeX install and real-time collaboration. A compile takes a few seconds.
 
 ![LaTeX Beamer Template — Modern & Clean preview](preview.png)
 
